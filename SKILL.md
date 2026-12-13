@@ -3,6 +3,12 @@
 ## Purpose
 Find the user's photos in Jarvis's uploaded library or a connected device gallery. The `media-library` CLI covers uploaded photos only. Images and videos Muse generated are in `~/workspace/imagine_media`, and `muse.read` on a directory shows each file's modified time.
 
+## House adaptation — how lugas works
+
+- Lugas's own uploads also live on disk under ~/workspace/user/media_library/ — when a library photo is picked for a video package, copy the file into the package folder and note its source path in the package notes.
+- A description match is a candidate, not proof: view the actual image before it is used in anything that publishes.
+- Report briefly in Indonesian: what was found, its date/path, and any match you are unsure about — never present an uncertain match as the photo.
+
 ## Device Photos
 
 Search connected galleries for explicit gallery requests, or when uploaded or attached images are insufficient for a personal photo request.
